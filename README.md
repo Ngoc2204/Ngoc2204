@@ -1,21 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi%20there!%20I'm%20Ngoc%20👋&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-stack%20Developer%20|%20Laravel%20•%20ReactJS%20•%20Flutter&descAlignY=55&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi%20there!%20I'm%20Ngoc%20👋&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20Software%20Engineer%20%7C%20Web%20%E2%80%A2%20Backend%20%E2%80%A2%20Mobile&descAlignY=55&descSize=18" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Full-stack+Developer+%F0%9F%9A%80;Laravel+%7C+ReactJS+%7C+Flutter+%F0%9F%8C%9F;Building+clean+%26+user-focused+apps+%F0%9F%8E%AF;Always+learning%2C+always+shipping+%F0%9F%93%A6)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Engineer;TypeScript+%7C+Node.js+%7C+NestJS;PHP+%7C+Laravel+%7C+React+%7C+Flutter;Building+web+and+mobile+applications)](https://git.io/typing-svg)
 
 <p>
+  <a href="https://www.nguyentatngoc.io.vn/">
+    <img src="https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=firefox-browser&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/nguyentatngoc2004">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:lienhe@nguyentatngoc.io.vn">
+    <img src="https://img.shields.io/badge/Work_Email-6E40C9?style=for-the-badge&logo=maildotru&logoColor=white" />
+  </a>
   <a href="mailto:nguyentatngoc110022@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://nguyentatngoc.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox-browser&logoColor=white" />
-  </a>
-  <a href="https://facebook.com/tat.ngoc.2004" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="https://github.com/Ngoc2204" target="_blank">
+  <a href="https://github.com/Ngoc2204">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://facebook.com/tat.ngoc.2004">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
 </p>
 
@@ -25,36 +31,21 @@
 
 ---
 
-## 🧑‍💻 About Me
-
-```yaml
-name:       Nguyen Tat Ngoc
-role:       Full-stack Developer
-location:   Vietnam 🇻🇳
-focus:
-  - Backend systems with Laravel & ASP.NET Core
-  - Modern frontend interfaces with ReactJS
-  - Cross-platform mobile apps with Flutter
-currently:  Building real-world, user-focused products
-passionate: Clean architecture • Performance • Quality
-```
-
-> *"I enjoy building efficient, clean, and user-focused web and mobile applications. Always learning, always shipping."*
-
----
-
 ## 🛠️ Tech Stack
 
 ### ⚙️ Backend
 <p>
-  <img src="https://img.shields.io/badge/Laravel-F9322C?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-F9322C?style=for-the-badge&logo=laravel&logoColor=white" />
 </p>
 
 ### 🎨 Frontend
 <p>
-  <img src="https://img.shields.io/badge/ReactJS-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -66,13 +57,16 @@ passionate: Clean architecture • Performance • Quality
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
 </p>
 
-### 🗄️ Database & Tools
+### 🗄️ Database, Tools & Testing
 <p>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
 
@@ -98,10 +92,10 @@ passionate: Clean architecture • Performance • Quality
 
 ---
 
-## 🏅 Skills & Technologies
+## 🧩 Skills & Technologies
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,dotnet,react,js,html,css,flutter,dart,mysql,docker,git,vscode&theme=dark&perline=7" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,php,laravel,react,nextjs,flutter,dart,postgres,mysql,redis,docker,linux,nginx,git,vscode&theme=dark&perline=9" />
 </div>
 
 ---
@@ -117,21 +111,25 @@ passionate: Clean architecture • Performance • Quality
 ## 🗓️ Contribution Grid
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/6E40C9/Ngoc2204" alt="Ngoc2204 Github chart" />
+  <img src="https://ghchart.rshah.org/6E40C9/Ngoc2204" alt="Ngoc2204 GitHub contribution chart" />
 </div>
 
 ---
 
 <div align="center">
 
-### 💬 Let's connect and build something amazing together!
+### 💬 Let's connect
 
-<a href="mailto:nguyentatngoc110022@gmail.com">
-  <img src="https://img.shields.io/badge/Send%20me%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:lienhe@nguyentatngoc.io.vn">
+  <img src="https://img.shields.io/badge/Email_Me-6E40C9?style=for-the-badge&logo=maildotru&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://nguyentatngoc.github.io">
-  <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-FF5722?style=for-the-badge&logo=firefox-browser&logoColor=white" />
+<a href="https://www.nguyentatngoc.io.vn/">
+  <img src="https://img.shields.io/badge/Visit_My_Portfolio-FF5722?style=for-the-badge&logo=firefox-browser&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/nguyentatngoc2004">
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <br/><br/>
